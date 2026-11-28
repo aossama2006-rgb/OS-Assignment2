@@ -92,5 +92,7 @@ Project developed by Ahmed Ossama
 Completed as part of the CSE233(Operating Systems) Assignment 2.
 
 ### License
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+This project is licensed under the MIT License
+https://opensource.org/license/mit
+
 
