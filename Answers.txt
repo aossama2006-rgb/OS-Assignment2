@@ -1,0 +1,91 @@
+1-Write the code examples you have seen in Lab-5. Explain each one and what it does
+
+Exercise 1:
+-----------
+what it does?
+it creates a new process using fork()
+-----------
+after fork ()
+ 2 processes are created one child process and one parent process
+
+ then getpid() returns the PID of each one
+------------------
+ the parent process PID: 2285
+ the child process  PID: 2286
+----------
+If Statements
+ if pid == 0 this means child process
+ if pid > 0 this means parent process
+ if pid < 0 this means the fork() operation is failed
+
+Exercise 2:
+---------------
+the sleep 300 & command runs a process in background for 300 sec
+the jobs command displays the background processes and their status
+the & in sleep process allows the terminal to accept new commands immediately without waiting
+-------------
+the sleep 300 & output is  2522 PID from my output
+then jobs output  +  Running    sleep 300 &  from my output
+----------
+Exercise 3:
+-----------
+ps aux | grep sleep   displays the sleep processes
+
+kill <PID>            kills or stop the background process of this PID
+
+ps aux | grep sleep   Checks again whether the sleep process is still running or not
+-----------
+Exercise 4:
+------------
+from my commands
+kill -STOP 2730 -->   pauses the process with PID 2730
+   
+kill -CONT 2730 -->  resumes the stopped process
+------------
+Exercise 5:
+--------------
+file1.c --> defines a function called hello() and prints this message Hello from file1!
+file2.c --> declares a function called hello() and calls hello() function from file1 and it contains the main program 
+---------------------------
+gcc file1.c file2.c -o output_program -->     compile the both files and links them together 
+
+./output_program ---> get the output
+
+gcc file1.c -o test_fail -->  produces an error because it does not contain the main() function
+----------------
+the edit i made it 
+-------------------
+i change the print message in file1 only from ---> Hello from file1!  to -->  Hello from Linux Mint
+
+then ihave done --> gcc file1.c file2.c -o output_program ---> to compile the both files and links them together after the edit
+
+after ido ./output_program ---> to get the output
+
+Exercise 6:
+----------
+the simple_program.c has the main() function with print message on it
+
+gcc simple_program.c -o simple_program --->   compiles the C file and creates an executable file named simple_program from it 
+
+ldd simple_program --> displays the shared libraries the program depends on to run
+
+
+the libraries are dynamically loaded
+---------------------------------------
+linux-vdso.so.1
+libc.so.6
+/lib64/ld-linux-x86-64.so.2
+
+
+
+2-Explain what is the job of the Linker
+ 
+the linker combines different files and connect the functions between them
+
+
+3-Explain what is the job of the Loader
+
+loads  the executable program into memory and prepare it for excecution and it could required shared libraries
+
+
+
