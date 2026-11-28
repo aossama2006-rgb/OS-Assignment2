@@ -86,7 +86,7 @@ make clean
 - Linux Process Management Commands
 
 ### Authors
-Project developed by [Your Name].
+Project developed by Ahmed Ossama
 
 ### Project Status
 Completed as part of the CSE233(Operating Systems) Assignment 2.
