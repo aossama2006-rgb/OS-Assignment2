@@ -37,7 +37,7 @@ Pauses a running process and then continues it using:
 - `kill -CONT`
 
 ### 5. Role of the Linker
-Compiles two separate C files and links them together with GCC into one executable.
+Compiles two separate C files and links them together with gcc into one executable.
 
 ### 6. Role of the Loader
 Uses `ldd` to list the shared libraries an executable needs when it runs.
