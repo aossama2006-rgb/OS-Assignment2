@@ -6,7 +6,7 @@ This is my solution for Assignment 2 in CSE233 (Operating Systems). It's based o
 
 ## Requirements
 - Linux
-- GCC
+- gcc
 - Make
 
 ## Project Contents
@@ -80,8 +80,7 @@ make clean
 
 ## Built With
 - C
-- GCC
-- Linux system calls
+- gcc
 - Make
 - Linux commands (`ps`, `jobs`, `kill`, `ldd`)
 
