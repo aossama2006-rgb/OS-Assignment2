@@ -18,7 +18,7 @@ This is my solution for Assignment 2 in CSE233 (Operating Systems). It's based o
 | `file2.c` | Calls `hello()` from `file1.c`. Both files are linked together into `output_program`. |
 | `simple_program.c` | A simple program that shows how dynamic libraries get loaded. |
 | `Makefile` | Has the commands to build and run everything. |
-| `answers.txt` | My written answers and explanations for the assignment questions. |
+| `Answers.txt` | My written answers and explanations for the assignment questions. |
 
 ## Exercises
 
